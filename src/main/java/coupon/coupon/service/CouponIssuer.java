@@ -28,6 +28,7 @@ public class CouponIssuer {
         this.observers = observers;
     }
 
+    @Transactional
     public MemberCoupon issueCoupon(Long couponId, Long memberId) {
         log.info("쿠폰 발급 요청: couponId={}, memberId={}", couponId, memberId);
 
